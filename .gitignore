@@ -20,4 +20,5 @@ corpus/
 # secrets
 .env
 .env.*
+!/.env.example
 cookies.txt
